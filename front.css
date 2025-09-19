@@ -1,0 +1,130 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+h5 {
+
+    color: red;
+    font-size: 18px;
+
+}
+
+p {
+    color: black;
+    font-size: 15px;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-family: arial;
+}
+
+.category h1 {
+
+    font-size: 25px;
+}
+
+.category {
+
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    text-align: center;
+}
+
+.category h3 {
+
+    background-color: black;
+    color: white;
+}
+
+.card {
+
+    background-color: whitesmoke;
+    text-decoration: none;
+    display: inline-block;
+    height: auto;
+}
+
+.card img {
+
+
+    width: 100%;
+    height: 270px;
+    border-radius: 2px;
+    border: 3px solid gray; 
+    object-fit: cover;
+    transition: 0.3s ease-in-out;
+    /* border-style:  solid;
+    border-width: 3px;
+    border-image: url("img/s11.jpg"); */
+}
+
+.card img:hover {
+
+
+    transform: scale(0.9);
+    cursor: pointer;
+}
+
+h4 {
+
+    font-size: 35px;
+
+}
+.footer-container{
+
+    font-size: 18px;
+    padding: 10px;
+}
+
+
+.footer-container h5{
+    font-size: 18px;
+    padding-bottom: 10px;
+    text-decoration: underline;
+    color: red;
+    margin-left: 85px; 
+    padding-right: 70px; 
+    
+}
+
+.f1 {
+
+    padding-left: 0;
+    margin-left: 20px;
+    font-size: 25px;
+}
+
+.f1 li {
+
+     list-style-type: none;
+    padding-bottom: 10px;
+    font-size: 13px;
+}
+.f1 li a {
+    text-decoration: none;
+    color: white;
+}
+
+.f1 li a:hover {
+
+    color: orange;
+}
+
+
+.icon {
+
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    width: 25%;
+}
+
+.icon i:hover {
+
+    color: orange;
+}

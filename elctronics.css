@@ -1,0 +1,122 @@
+* {
+
+    padding: 0;
+    margin: 0;
+}
+
+.carousel-item {
+
+    width: 100%;
+    height: 100%;
+}
+
+.carousel-item img {
+
+    height: 500px;
+}
+
+h1 {
+
+    text-align: center;
+    font-size: 25px;
+}
+
+.category {
+
+    width: 100%;
+    height: auto;
+
+}
+
+.card {
+
+    display: inline-block;
+    height: auto;
+    text-decoration: none;
+    border: none;
+    background-color: rgb(213, 211, 206);
+    padding: 10px;
+}
+
+.card img {
+
+    width: 100%;
+    height: 270px;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: 0.3s ease-in-out;
+    background-color: rgb(213, 211, 206);
+
+
+}
+
+.card img:hover {
+
+    transform: scale(0.8);
+}
+
+.card h3 {
+
+    text-align: center;
+    font-size: 25px;
+    background-color: rgb(199, 196, 196);
+    color: black;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.footer-container{
+
+    font-size: 18px;
+    padding: 10px;
+}
+
+
+.footer-container h5{
+    font-size: 15px;
+    padding-bottom: 10px;
+    text-decoration: underline;
+    color: red;
+    margin-left: 85px; 
+    padding-left: 20px; 
+    
+}
+.f1{
+
+    padding-left: 0;
+    margin-left: 120px;
+}
+.f1 li {
+
+    list-style-type: circle;
+    padding-bottom: 10px;
+    font-size: 13px;
+}
+
+.f1 li a {
+    text-decoration: none;
+    color: white;
+    
+}
+
+.f1 li a:hover {
+
+    color: orange;
+}
+
+
+.icon {
+
+    text-align: center;
+    margin: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    width: 25%;
+    margin: auto;
+
+
+}
+
+.icon i:hover {
+    color: orange;
+}

@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+
+body {
+
+    background-color: rgb(14, 13, 13);
+    
+}
+
+
+.main {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: auto; 
+    flex-wrap: wrap;
+     max-width: 100%;
+    height: auto;
+    padding: 20px;
+}
+.main img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%;
+    
+} 
+/* .main img:hover{
+
+    transform: scale(0.9);
+} */
+
+.navbar-nav a {
+
+    font-size: 18px;
+}
+.content{
+
+    max-width: 600px;
+    text-align: justify;
+}
+@media (max-width:768px){
+
+    .main{
+
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .main img{
+
+        width: 250px;
+        height: 250px;
+    }
+    .content h2{
+
+        font-size: 24px;
+        text-decoration: underline;
+    }
+    .content p{
+        font-size: 16px;
+    }
+}
+
+@media (max-width:480px){
+
+    .main img{
+
+        width: 200px;
+        height: 200px;
+    }
+    .content h2{
+
+        font-size: 20px;
+        text-decoration: underline;
+       
+    }
+    .content p{
+        font-size: 14px;
+    }
+}
+/* .content p {
+
+    font-size: 18px;
+
+}
+
+.content h2 {
+
+    text-align: center;
+    font-size: 30px;
+    text-decoration: underline;
+    text-decoration-color: orange;
+    text-underline-offset: 10px;
+}
+
+ img {
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+  
+} 
+
+img:hover {
+
+    transform: scale(0.8);
+} */
+
+.icon {
+
+    display: flex;
+    justify-content: space-evenly;
+    width: 25%;
+    margin: auto;
+}
+
+i:hover {
+
+    color: wheat;
+    transform: scale(1.6);
+
+}
+
+@keyframes bgColor {
+
+    0% {
+        color: rgb(194, 225, 131);
+    }
+
+    25% {
+
+        color: rgb(198, 112, 112);
+    }
+
+    50% {
+
+        color: rgb(98, 98, 210)
+    }
+
+    75% {
+
+        color: rgb(88, 25, 25);
+    }
+
+    100% {
+
+        color: rgb(28, 146, 146)
+    }
+}
+
+.footer-container {
+
+    font-size: 18px;
+    padding: 10px;
+}
+
+
+.footer-container h5 {
+    font-size: 15px;
+    padding-bottom: 10px;
+    text-decoration: underline;
+    color: red;
+    margin-left: 85px;
+    padding-left: 20px;
+
+}
+
+.f1 {
+
+    padding-left: 0;
+    margin-left: 120px;
+}
+
+.f1 li {
+
+    list-style-type: circle;
+    padding-bottom: 10px;
+    font-size: 13px;
+}
+
+.f1 li a {
+    text-decoration: none;
+    color: white;
+
+}
+
+.f1 li a:hover {
+
+    color: orange;
+}

@@ -1,0 +1,106 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+h1{
+
+    text-align: center;
+    font-size: 25px;
+}
+.mens-shorts-collection{
+
+    display: flex;
+    justify-content: space-evenly;
+     width: 100%;
+     height: auto;
+   
+   
+   
+}
+.mens-collection-shorts-card{
+
+    width: 100%;
+    height: auto;
+    padding: 10px;
+}
+.mens-collection-shorts-card img{
+
+    
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    cursor: pointer;
+    
+    
+}
+.mens-collection-shorts-card img:hover{
+
+    display: block;
+    transform: scale(0.9);
+}
+
+.brands{
+
+    color: red;
+    font-weight: bold;
+    font-size: 15px;
+}
+.price{
+    color: black;
+    font-size: 13px;
+    font-weight: bold;
+}
+span{
+
+    color: orange;
+}
+.icon{
+
+    display: flex;
+    justify-content: space-between;
+    width: 25%;
+    margin: auto;
+}
+.icon i:hover{
+
+    color: orange;
+}
+.footer-container{
+
+    font-size: 18px;
+    padding: 10px;
+}
+
+
+.footer-container h5{
+    font-size: 15px;
+    padding-bottom: 10px;
+    text-decoration: underline;
+    color: red;
+    margin-left: 85px; 
+    padding-left: 20px; 
+    
+}
+.f1{
+
+    padding-left: 0;
+    margin-left: 120px;
+}
+.f1 li {
+
+    list-style-type: circle;
+    padding-bottom: 10px;
+    font-size: 13px;
+}
+
+.f1 li a {
+    text-decoration: none;
+    color: white;
+    
+}
+
+.f1 li a:hover {
+
+    color: orange;
+}

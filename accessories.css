@@ -1,0 +1,96 @@
+*{
+    padding: 0;
+    margin: 0;
+    
+}
+body{
+
+    width: 100%;
+    height: auto;
+}
+.carousel-item{
+
+  width: 100vw;
+  height: 500px;
+   
+}
+h1{
+
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+.all-accessories{
+
+    width: 100%;
+}
+.all-accesories-card{
+
+    background-color: rgb(241, 228, 204);
+    padding: 20px;
+}
+.all-accesories-card img{
+
+     width:200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: rgb(241, 228, 204);;
+}
+.all-accesories-card img:hover{
+
+    transform: scale(0.9);
+    cursor: pointer;
+}
+.all-accesories-card h3{
+
+    text-align: center;
+}
+.icon{
+
+    display: flex;
+    justify-content: space-evenly;
+    width: 25%;
+    margin: auto;
+}
+.icon i:hover{
+
+    color: orange;
+}
+.footer-container{
+
+    font-size: 18px;
+    padding: 10px;
+}
+
+
+.footer-container h5{
+    font-size: 15px;
+    padding-bottom: 10px;
+    text-decoration: underline;
+    color: red;
+    margin-left: 85px; 
+    padding-left: 20px; 
+    
+}
+.f1{
+
+    padding-left: 0;
+    margin-left: 120px;
+}
+.f1 li {
+
+    list-style-type: circle;
+    padding-bottom: 10px;
+    font-size: 13px;
+}
+
+.f1 li a {
+    text-decoration: none;
+    color: white;
+    
+}
+
+.f1 li a:hover {
+
+    color: orange;
+}

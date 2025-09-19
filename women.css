@@ -1,0 +1,99 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.carousel-item{
+
+ width: 100%;
+ height: 100%;
+}
+.carousel-item img{
+
+   
+    height: 500px;
+}
+.womens-bag{
+
+    width: 100%;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    
+    
+    
+}
+.womens-bag-card{
+    padding: 5px;
+    background-color: beige;
+    
+}
+.womens-bag-card img{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    padding: 10px;
+    cursor: pointer;
+    background-color: beige;
+    
+    
+}
+.womens-bag-card img:hover{
+
+    transform: scale(0.9);
+}
+h1{
+    text-align: center;
+    font-size: 25px;
+}
+h3{
+    font-size: 20px;
+    text-align: center;
+}
+.icon{
+
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    width: 25%;
+}
+.icon i:hover{
+
+    color: orange;
+}
+.footer-container{
+
+    font-size: 18px;
+    padding: 10px;
+}
+
+
+.footer-container h5{
+    font-size: 15px;
+    padding-bottom: 10px;
+    text-decoration: underline;
+    color: red;
+    margin-left: 85px; 
+    padding-left: 20px; 
+    
+}
+.f1{
+
+    padding-left: 0;
+    margin-left: 120px;
+}
+.f1 li {
+
+    list-style-type: circle;
+    padding-bottom: 10px;
+    font-size: 13px;
+}
+
+.f1 li a {
+    text-decoration: none;
+    color: white;
+    
+}
+
+.f1 li a:hover {
+
+    color: orange;
+}
